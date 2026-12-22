@@ -58,6 +58,8 @@ java -cp "$env:TEMP" cn.ysu.matrix.Check Matrix16.apk
 
 打样前请自己复核原理图、封装与丝印（尤其是点阵供电网络标的是 VCC），按嘉立创规则导出 Gerber 下单。
 
+嘉立创开源平台用的项目介绍见 [`嘉立创开源说明.md`](嘉立创开源说明.md)（只含项目整体说明与 App 介绍）。
+
 ## 硬件资料
 
 ![主板正面三维预览](images/board-front.png)
