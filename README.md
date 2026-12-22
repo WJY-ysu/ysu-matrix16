@@ -47,6 +47,17 @@ javac --release 8 -encoding UTF-8 -d "$env:TEMP" src/cn/ysu/matrix/Protocol.java
 java -cp "$env:TEMP" cn.ysu.matrix.Check Matrix16.apk
 ```
 
+## 制板文件
+
+想自己打板可以直接用这两个工程文件（都在仓库根目录）：
+
+| 文件 | 用什么打开 | 内容 |
+| --- | --- | --- |
+| [`制板文件-嘉立创.epro2`](制板文件-嘉立创.epro2) | 嘉立创EDA 专业版（导入工程） | 原理图 + PCB，贴片版，推荐 |
+| [`制板文件-AD.zip`](制板文件-AD.zip) | 解压后用 Altium Designer（Protel ASCII 工程：`单片机实训/贴片版.PrjPcb`） | 原理图 `P1.schdoc` + PCB `PCB2.pcbdoc` |
+
+打样前请自己复核原理图、封装与丝印（尤其是点阵供电网络标的是 VCC），按嘉立创规则导出 Gerber 下单。
+
 ## 硬件资料
 
 ![主板正面三维预览](images/board-front.png)
@@ -55,4 +66,4 @@ java -cp "$env:TEMP" cn.ysu.matrix.Check Matrix16.apk
 
 [PCB 正面](images/pcb-front.png) · [背面走线](images/copper-back.png) · [外壳预览](images/case.png) · [取模界面](images/font.png) · [手机界面](images/app.jpg)
 
-图片供理解布局，不含可投产的 PCB 工程、Gerber 或外壳模型。原创程序采用 [MIT](LICENSE)，第三方材料见 [许可说明](NOTICE.md)。
+图片供理解布局；PCB 工程见上方「制板文件」，不含外壳模型的生产文件。原创程序采用 [MIT](LICENSE)，第三方材料见 [许可说明](NOTICE.md)。
