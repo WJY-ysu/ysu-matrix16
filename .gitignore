@@ -1,0 +1,17 @@
+Matrix16/Objects/
+Matrix16/Listings/
+Matrix16/Check/
+Matrix16/DebugConfig/
+*.uvoptx
+*.uvguix.*
+*.log
+*.idsig
+*.p12
+*.keystore
+*.jks
+*.dpapi
+__pycache__/
+*.pyc
+MatrixApp/Matrix16.apk
+Thumbs.db
+.DS_Store
